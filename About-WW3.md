@@ -12,4 +12,4 @@ For more detailed information:
 
 [Google Scholar](https://scholar.google.com/scholar?hl=en&as_sdt=0,21&q=%22wavewatch+III%22&scisbd=1){:target="_blank"}
 
-<a href="http://www.google.com" target="blank">google</a>
+<a href="http://www.google.com" target="new">google</a>
