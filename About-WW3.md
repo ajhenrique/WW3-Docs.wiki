@@ -1,3 +1,5 @@
+WAVEWATCH III &
+
 WAVEWATCH III<sup>&reg;</sup> (Tolman 1997, 1999a, 2009) is a third generation wave
     model developed at NOAA/NCEP in the spirit of the WAM model (WAMDIG 1988,
     Komen <I>et al</I>.  1994). It is a further development of the model
@@ -9,7 +11,7 @@ WAVEWATCH III<sup>&reg;</sup> (Tolman 1997, 1999a, 2009) is a third generation w
     version 3.14, WAVEWATCH III<sup>&reg;</sup> is evolving from a wave model into a wave
     modeling framework, which allows for easy development of additional physical
     and numerical approaches to wave modeling.
-    </p>
+ 
 
 
 WAVEWATCH III<sup>&reg;</sup> solves the random phase spectral action density balance
