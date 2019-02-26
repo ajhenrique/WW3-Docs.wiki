@@ -15,3 +15,7 @@ For more detailed information:
 [go](https://scholar.google.com/scholar){:target="_blank"}
 
 <a href="http://www.google.com" target="new">google</a>
+
+$R('#content', {
+    linkNewTab: true
+});
