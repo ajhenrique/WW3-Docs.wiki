@@ -1,4 +1,4 @@
-WAVEWATCH III &trade; is a community framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. 
+WAVEWATCH III &trade; is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. 
 
 The core of the framework consists of the WAVEWATCH III<sup>&reg;</sup> third-generation wave model, developed at NOAA/NCEP in the spirit of the WAM model (WAMDIG 1988, Komen <I>et al</I>, 1994), which evolved from WAVEWATCH (Delft: Tolman 1989, 1991a), and WAVEWATCH II (NASA Goddard: Tolman, 1992). WAVEWATCH III<sup>&reg;</sup> differs from its predecessors in many important points such as governing equations, model structure, numerical methods and physical parameterizations.
 
