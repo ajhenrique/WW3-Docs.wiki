@@ -10,4 +10,4 @@ For more detailed information:
 
 [[Numerics]]
 
-[Google Scholar](https://scholar.google.com/scholar?hl=en&as_sdt=0,21&q=%22wavewatch+III%22&scisbd=1)
+[Google Scholar](https://scholar.google.com/scholar?hl=en&as_sdt=0,21&q=%22wavewatch+III%22&scisbd=1){:target="_blank"}
