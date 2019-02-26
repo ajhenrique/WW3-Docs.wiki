@@ -1,4 +1,4 @@
-        <ul>        
+<ul>        
         <li class="reg">The model is written in ANSI standard FORTRAN 90, fully
         modular and fully allocatable.</li>        
         <li class="reg">The model uses a regularly spaced longitude-latitude grid
@@ -32,4 +32,4 @@
         parallelisms using OpenMP compiler directives.</li>        
         <li class="reg">The model can optionally be compiled for a distributed memory
         environment using the Message Passing Interface (MPI, see Tolman 2002a).</li>        
-        </ul>
+</ul>
