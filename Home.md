@@ -2,7 +2,7 @@ Welcome to the WW3-Docs wiki!
 
 Here you will find information about development of the WAVEWATCH III&trade; modeling framework, including an overview, latest development news (or news in development), a quick-start guide, general rules of developer etiquette, and links to technical documents.
 
-WAVEWATCH III&trade; is a community framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.
+WAVEWATCH III&trade; is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.
 
 | [[About WW3]] | [[WW3 News]] | [[Quick Start]] | [[ Developer Guide ]] | [[Tech Docs]] |
 |:-------------------:|:-------------------:|:-------------------:|:-------------------:|:-------------------:|
