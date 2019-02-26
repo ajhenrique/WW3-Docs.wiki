@@ -11,8 +11,8 @@ WAVEWATCH III<sup>&reg;</sup> (Tolman 1997, 1999a, 2009) is a third generation w
     and numerical approaches to wave modeling.
     </p>
 
-    <p>
-    WAVEWATCH III<sup>&reg;</sup> solves the random phase spectral action density balance
+
+WAVEWATCH III<sup>&reg;</sup> solves the random phase spectral action density balance
     equation for wavenumber-direction spectra. The implicit assumption of this
     equation is that properties of medium (water depth and current) as well as the
     wave field itself vary on time and space scales that are much larger than the
