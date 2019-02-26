@@ -15,3 +15,5 @@ For more detailed information:
 <a target="_blank" href=https://scholar.google.com/scholar>Target blank</a>
 
 [go](https://scholar.google.com/scholar:target="_blank"}
+
+<a href="http://www.google.com" target="blank">google</a>
