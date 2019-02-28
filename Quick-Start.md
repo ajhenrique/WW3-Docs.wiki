@@ -1,4 +1,4 @@
-## Quick Start for New Users
+## Quick Start
 
 ### [What is GitHub?](https://guides.github.com/introduction/flow/)
 
