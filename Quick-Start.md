@@ -4,6 +4,8 @@
 
 ### [[What is WW3|About WW3]]
 
+### [What is GitFlow?|WW3 Gitflow]
+
 Given you know what WW3 and GitHub are (hint: check the two links above), this guide assumes the best way to get started is to get your hands dirty and learn on the job. 
 
 Before you do that, note that the WW3 package has two parts that need to be combined so all runs smoothly: the GitHub repo itself, and a binary data file bundle that needs to be obtained from our ftp site. To do that follow the steps below.
