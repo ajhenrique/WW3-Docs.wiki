@@ -5,7 +5,7 @@ The WW3 development package will be moving to github employing the git distribut
 
 What is Gitflow ?
 
-The idea of Gitflow originated from a blog that was written by Vincent Driessen in 2010. The original blog can be seen here. Gitflow is a philosophy for managing branches in a development repository. It is very clean and straightforward and has been adopted as the standard for code management all over the world. The figure from Vincent’s blog is reproduced below.  
+The idea of Gitflow originated from a blog that was written by Vincent Driessen in 2010. The original blog can be seen [here](https://nvie.com/posts/a-successful-git-branching-model/). Gitflow is a philosophy for managing branches in a development repository. It is very clean and straightforward and has been adopted as the standard for code management all over the world. The figure from Vincent’s blog is reproduced below.  
 
 This is not a new idea, we have followed some them and many code development communities are well aware of this approach.  At its heart the concept of Gitflow is a series of branches with strict functions, as follows:
 develop: This is the main development trunk. All code development uses this branch for syncing and coordinating. This is different from the master in very definite ways. For example, updates to develop can only be done by the code manager of a trusted institutional fork after the code has been approved by a team of assigned reviewers. 
@@ -14,6 +14,7 @@ feature: These are the branches where developers work. They are always created o
 release: This branch is created once the development reaches a certain stage that you are ready to “freeze” the code for release to the community. A release branch is where detailed/exhaustive testing happens and bugs are fixed. This branch keeps getting merged back to develop to ensure that bug fixes get back to the main development trunk. 
 hotfix: This is a bugfix branch that is only created from the master to address immediate fixes that were overlooked in the testing process (it will happen, rest assured). 
 
+[[/images/git-model-2x.png]]
 
 Figure 1: A Git Flow branching Strategy taken from Vincent Driessen’s blog
 
