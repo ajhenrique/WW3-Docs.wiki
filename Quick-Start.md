@@ -4,7 +4,7 @@
 
 ### [[What is WW3|About WW3]]
 
-### [What is GitFlow?|WW3 Gitflow]
+### [[What is GitFlow?|WW3 Gitflow]]
 
 Given you know what WW3 and GitHub are (hint: check the two links above), this guide assumes the best way to get started is to get your hands dirty and learn on the job. 
 
