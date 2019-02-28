@@ -11,7 +11,6 @@ Abdalla, S., and J.&nbsp;R. Bidlot (2002), Wind gustiness and air density effect
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">2
 </td><td>
-  Chawla]rep:Abdolalli2018
 Abdolali, A., A.&nbsp;Roland, A.&nbsp;V. der Westhuysen, Z.&nbsp;Ma, and A.&nbsp;Chawla (2018),
   Wind wave modeling of storm-induced hurricanes using implicit scheme in
   wavewatch iii model over large scale resolved bathymetries, modeling of
@@ -23,7 +22,6 @@ Abdolali, A., A.&nbsp;Roland, A.&nbsp;V. der Westhuysen, Z.&nbsp;Ma, and A.&nbsp
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">3
 </td><td>
-  Moghimi, and Vinogradov]rep:Abdolalli2019
 Abdolali, A., A.&nbsp;Roland, A.&nbsp;V. der Westhuysen, A.&nbsp;Chawla, S.&nbsp;Moghimi, and
   S.&nbsp;Vinogradov (2019), On the comparison of implicit with explicit schemes in
   wave watch iii, 99th AMS Annual Meeting - American Meteorological
@@ -70,7 +68,6 @@ Ardhuin, F., and A.&nbsp;Roland (2012), Coastal wave reflection, directional spr
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">9
 </td><td>
-  Thomson, Kohout, Doble, and Wadhams]Aea18
 Ardhuin, F., G.&nbsp;Boutin, J.&nbsp;Stopa, F.&nbsp;Girard-Ardhuin, C.&nbsp;Melsheimer, J.&nbsp;Thomson,
   A.&nbsp;Kohout, M.&nbsp;Doble, and P.&nbsp;Wadhams (), Wave attenuation through an arctic
   marginal ice zone on 12 october 2015: 2. numerical modeling of waves and
@@ -81,7 +78,6 @@ Ardhuin, F., G.&nbsp;Boutin, J.&nbsp;Stopa, F.&nbsp;Girard-Ardhuin, C.&nbsp;Mels
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">10
 </td><td>
-  Jessen]art:Aea03a
 Ardhuin, F., W.&nbsp;C. O'Reilly, T.&nbsp;H.&nbsp;C. Herbers, and P.&nbsp;F. Jessen (2003), Swell
   transformation across the continental shelf. Part I: Attenuation and
   directional broadening, J. Phys. Oceanogr., <b> 33</b>, 1,921-1,939.
@@ -90,7 +86,6 @@ Ardhuin, F., W.&nbsp;C. O'Reilly, T.&nbsp;H.&nbsp;C. Herbers, and P.&nbsp;F. Jes
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">11
 </td><td>
-  Collard]art:ACC09
 Ardhuin, F., B.&nbsp;Chapron, and F.&nbsp;Collard (2009natexlaba), Ocean swell
   evolution from distant storms, Geophys. Res. Lett., <b> 36</b>,
   doi10.1029/2008GL037030.
@@ -99,7 +94,6 @@ Ardhuin, F., B.&nbsp;Chapron, and F.&nbsp;Collard (2009natexlaba), Ocean swell
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">12
 </td><td>
-  and Roland]art:Aea09
 Ardhuin, F., L.&nbsp;Mari&eacute;, N.&nbsp;Rascle, P.&nbsp;Forget, and A.&nbsp;Roland
   (2009natexlabb), Observation and estimation of Lagrangian, Stokes
   and Eulerian currents induced by wind and waves at the sea surface,
@@ -109,7 +103,6 @@ Ardhuin, F., L.&nbsp;Mari&eacute;, N.&nbsp;Rascle, P.&nbsp;Forget, and A.&nbsp;R
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">13
 </td><td>
-  van der Westhuysen, Queffeulou, Lefevre, Aouf, and Collard]art:Aea10
 Ardhuin, F., W.&nbsp;E. Rogers, A.&nbsp;V. Babanin, J.&nbsp;Filipot, R.&nbsp;Magne, A.&nbsp;Roland,
   A.&nbsp;van der Westhuysen, P.&nbsp;Queffeulou, J.&nbsp;Lefevre, L.&nbsp;Aouf, and F.&nbsp;Collard
   (2010), Semiempirical dissipation source functions for ocean waves. Part I:
@@ -120,7 +113,6 @@ Ardhuin, F., W.&nbsp;E. Rogers, A.&nbsp;V. Babanin, J.&nbsp;Filipot, R.&nbsp;Mag
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">14
 </td><td>
-  Queffeulou, Obrebski, Sienkiewicz, and Vandermark]pro:Aea11
 Ardhuin, F., J.&nbsp;Hanafin, Y.&nbsp;Quilfen, B.&nbsp;Chapron, P.&nbsp;Queffeulou, M.&nbsp;Obrebski,
   J.&nbsp;Sienkiewicz, and D.&nbsp;Vandermark (2011natexlaba), Calibration of the
   IOWAGA global wave hindcast (1991-2011) using ECMWF and CFSR winds, in
@@ -131,7 +123,6 @@ Ardhuin, F., J.&nbsp;Hanafin, Y.&nbsp;Quilfen, B.&nbsp;Chapron, P.&nbsp;Queffeul
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">15
 </td><td>
-  Girard-Ardhuin]art:Aea11
 Ardhuin, F., J.&nbsp;Tournadre, P.&nbsp;Queffelou, and F.&nbsp;Girard-Ardhuin
   (2011natexlabb), Observation and parameterization of small icebergs:
   Drifting breakwaters in the Southern Ocean, Ocean Mod., <b>
@@ -149,7 +140,6 @@ Ardhuin, F., A.&nbsp;Rawat, and J.&nbsp;Aucan (2014), A numerical model for free
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">17
 </td><td>
-  Guitton, Mouche, and Stopa]art:Aea15
 Ardhuin, F., F.&nbsp;Collard, B.&nbsp;Chapron, F.&nbsp;Girard-Ardhuin, G.&nbsp;Guitton, A.&nbsp;Mouche,
   and J.&nbsp;Stopa (2015), Estimates of ocean wave heights and attenuation in sea
   ice using the SAR wave mode on Sentinel-1A, Geophys. Res.
@@ -159,7 +149,6 @@ Ardhuin, F., F.&nbsp;Collard, B.&nbsp;Chapron, F.&nbsp;Girard-Ardhuin, G.&nbsp;G
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">18
 </td><td>
-  Wadhams]art:Aea16
 Ardhuin, F., P.&nbsp;Sutherland, M.&nbsp;Doble, and P.&nbsp;Wadhams (2016), Ocean waves across
   the Arctic: Attenuation due to dissipation dominates over scattering for
   periods longer than 19 s, Geophys. Res. Lett., <b> 43</b>(11),
@@ -169,7 +158,6 @@ Ardhuin, F., P.&nbsp;Sutherland, M.&nbsp;Doble, and P.&nbsp;Wadhams (2016), Ocea
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">19
 </td><td>
-  Kao]art:babanin2011
 Babanin, A., T.-W. Hsu, A.&nbsp;Roland, S.-H. Ou, D.-J. Doong, and C.&nbsp;Kao (2011),
   Spectral wave modelling of typhoon krosa, Natural Hazards and Earth
   System Sciences, <b> 11</b>(2), 501-511.
@@ -225,7 +213,6 @@ Babanin, A.&nbsp;V., M.&nbsp;L. Banner, I.&nbsp;R. Young, and M.&nbsp;A. Donelan
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">26
 </td><td>
-  Walker]art:Bea10
 Babanin, A.&nbsp;V., K.&nbsp;N. Tsagareli, I.&nbsp;R. Young, and D.&nbsp;J. Walker (2010),
   Numerical investigation of spectral evolution of wind waves. Part II:
   Dissipation term and evolution tests, J. Phys. Oceanogr., <b>
@@ -250,7 +237,6 @@ Banner, M.&nbsp;L., A.&nbsp;V. Babanin, and I.&nbsp;R. Young (2000), Breaking pr
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">29
 </td><td>
-  Sclavo]Baet15
 Barbariol, F., A.&nbsp;Benetazzo, S.&nbsp;Carniel, and M.&nbsp;Sclavo (2015), Space-time wave
   extremes: The role of metocean forcings, J. Phys. Oceanogr., <b>
   45</b>(7), 1,897-1,916, doi10.1175/JPO-D-14-0232.1.
@@ -267,7 +253,6 @@ Battjes, J.&nbsp;A., and J.&nbsp;P. F.&nbsp;M. Janssen (1978), Energy loss and s
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">31
 </td><td>
-  Carniel, and Sclavo]Beet15
 Benetazzo, A., F.&nbsp;Barbariol, F.&nbsp;Bergamasco, A.&nbsp;Torsello, S.&nbsp;Carniel, and
   M.&nbsp;Sclavo (2015), Observation of extreme sea waves in a space-time ensemble,
   J. Phys. Oceanogr., <b> 45</b>(9), 2,261-2,275,
@@ -285,7 +270,6 @@ Bennetts, L.&nbsp;G., and V.&nbsp;A. Squire (2012), On the calculation of an att
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">33
 </td><td>
-  Chaumillon]art:bertin2014
 Bertin, X., K.&nbsp;Li, A.&nbsp;Roland, Y.&nbsp;J. Zhang, J.&nbsp;F. Breilh, and E.&nbsp;Chaumillon
   (2014), A modeling-based analysis of the flooding associated with xynthia,
   central bay of biscay, Coastal Engineering, <b> 94</b>, 80-89.
@@ -347,7 +331,6 @@ Booij, N., R.&nbsp;C. Ris, and L.&nbsp;H. Holthuijsen (1999), A third-generation
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">41
 </td><td>
-  and Accensi]art:Bea18
 Boutin, G., F.&nbsp;Ardhuin, D.&nbsp;Dumont, C.&nbsp;Sévigny, F.&nbsp;Girard-Ardhuin, and
   M.&nbsp;Accensi (2018), Floe size effect on wave-ice interactions: Possible
   effects, implementation in wave model, and evaluation, Journal of
@@ -432,7 +415,6 @@ Chawla, A., and H.&nbsp;L. Tolman (2008), Obstruction grids for spectral wave
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">52
 </td><td>
-  Kohout, Lund, Persson, Collins, Ackley, Montiel, and Shen]art:CRT17
 Cheng, S., W.&nbsp;E. Rogers, J.&nbsp;Thomson, M.&nbsp;Smith, M.&nbsp;J. Doble, P.&nbsp;Wadhams, A.&nbsp;L.
   Kohout, B.&nbsp;Lund, O.&nbsp;P. Persson, C.&nbsp;O. Collins, S.&nbsp;F. Ackley, F.&nbsp;Montiel, and
   H.&nbsp;H. Shen (2017), Calibrating a viscoelastic sea ice model for wave
@@ -500,7 +482,6 @@ Doble, M.&nbsp;J., and J.-R. Bidlot (2013), Wave buoy measurements at the
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">60
 </td><td>
-  Wadhams]art:Dob15
 Doble, M.&nbsp;J., G.&nbsp;D. Carolis, M.&nbsp;H. Meylan, J.-R. Bidlot, and P.&nbsp;Wadhams (2015),
   Relating wave attenuation to pancake ice thickness, using field measurements
   and model results, Geophys. Res. Lett., <b> 42</b>, 4473-4481,
@@ -510,7 +491,6 @@ Doble, M.&nbsp;J., G.&nbsp;D. Carolis, M.&nbsp;H. Meylan, J.-R. Bidlot, and P.&n
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">61
 </td><td>
-  Roland]art:dodet2013
 Dodet, G., X.&nbsp;Bertin, N.&nbsp;Bruneau, A.&nbsp;B. Fortunato, A.&nbsp;Nahon, and A.&nbsp;Roland
   (2013), Wave-current interactions in a wave-dominated tidal inlet,
   Journal of Geophysical Research: Oceans, <b> 118</b>(3), 1587-1605.
@@ -619,7 +599,6 @@ Fedele, F. (2012), Space-time extremes in short-crested storm seas, J.
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">75
 </td><td>
-  Sclavo, and Bastianini]Fed12eu
 Fedele, F., G.&nbsp;Gallego, A.&nbsp;Yezzi, A.&nbsp;Benetazzo, L.&nbsp;Cavaleri, M.&nbsp;Sclavo, and
   M.&nbsp;Bastianini (2012), Euler characteristics of oceanic sea states,
   Mathematics and Computers in Simulation, <b> 82</b>(6), 1,102-1,111.
@@ -628,7 +607,6 @@ Fedele, F., G.&nbsp;Gallego, A.&nbsp;Yezzi, A.&nbsp;Benetazzo, L.&nbsp;Cavaleri,
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">76
 </td><td>
-  Barbariol, and Ardhuin]Fed13
 Fedele, F., A.&nbsp;Benetazzo, G.&nbsp;Gallego, P.-C. Shih, A.&nbsp;Yezzi, F.&nbsp;Barbariol, and
   F.&nbsp;Ardhuin (2013), Space-time measurements of oceanic sea states,
   Ocean Mod., <b> 70</b>, 103-115.
@@ -637,7 +615,6 @@ Fedele, F., A.&nbsp;Benetazzo, G.&nbsp;Gallego, P.-C. Shih, A.&nbsp;Yezzi, F.&nb
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">77
 </td><td>
-  Amos]art:ferrarin2008
 Ferrarin, C., G.&nbsp;Umgiesser, A.&nbsp;Cucco, T.-W. Hsu, A.&nbsp;Roland, and C.&nbsp;L. Amos
   (2008), Development and validation of a finite element morphological model
   for shallow water basins, Coastal Engineering, <b> 55</b>(9),
@@ -647,7 +624,6 @@ Ferrarin, C., G.&nbsp;Umgiesser, A.&nbsp;Cucco, T.-W. Hsu, A.&nbsp;Roland, and C
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">78
 </td><td>
-  Davolio, Buzzi, Malguzzi, and Drofa]art:ferrarin2013
 Ferrarin, C., A.&nbsp;Roland, M.&nbsp;Bajo, G.&nbsp;Umgiesser, A.&nbsp;Cucco, S.&nbsp;Davolio, A.&nbsp;Buzzi,
   P.&nbsp;Malguzzi, and O.&nbsp;Drofa (2013), Tide-surge-wave modelling and forecasting
   in the mediterranean sea with focus on the italian coast, Ocean
@@ -821,8 +797,6 @@ Hasselmann, K. (1963natexlabb), On the non-linear transfer in a gravity
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">100
 </td><td>
-  Cartwright, Enke, Ewing, Gienapp, Hasselmann, Kruseman, Meerburg, M&uuml;ller,
-  Olbers, Richter, Sell, and Walden]art:JONSWAP
 Hasselmann, K., T.&nbsp;P. Barnett, E.&nbsp;Bouws, H.&nbsp;Carlson, D.&nbsp;E. Cartwright, K.&nbsp;Enke,
   J.&nbsp;A. Ewing, H.&nbsp;Gienapp, D.&nbsp;E. Hasselmann, P.&nbsp;Kruseman, A.&nbsp;Meerburg,
   P.&nbsp;M&uuml;ller, D.&nbsp;J. Olbers, K.&nbsp;Richter, W.&nbsp;Sell, and H.&nbsp;Walden (1973),
@@ -843,7 +817,6 @@ Hasselmann, S., and K.&nbsp;Hasselmann (1985), Computations and parameterization
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">102
 </td><td>
-  Barnett]art:Hea85b
 Hasselmann, S., K.&nbsp;Hasselmann, J.&nbsp;H. Allender, and T.&nbsp;P. Barnett (1985),
   Computations and parameterizations of the nonlinear energy transfer in a
   gravity-wave spectrum, Part II: Parameterizations of the nonlinear energy
@@ -893,7 +866,6 @@ Hino, M. (1968), Equilibrium-range spectra of sand waves formed by flowing
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">108
 </td><td>
-  Kieftenburg, and Kriezi]man:SWAN3
 Holthuijsen, L.&nbsp;H., N.&nbsp;Booij, R.&nbsp;C. Ris, I.&nbsp;G. Haagsma, A.&nbsp;T. M.&nbsp;M.
   Kieftenburg, and E.&nbsp;E. Kriezi (2001), SWAN Cycle III version 40.11
   user manual, Delft University of Technology, Department of Civil
@@ -926,7 +898,6 @@ J.&nbsp;Larson, E.&nbsp;O., R.&nbsp;Jacob (2005), The model coupling toolkit: A 
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">112
 </td><td>
-  Roland]art:janekovic2015
 Janekovic, I., Y.&nbsp;Hetzel, C.&nbsp;Pattiaratchi, E.&nbsp;Wijeratne, and A.&nbsp;Roland (),
   Unstructured high resolution 2-way coupled storm surge-wave model for
   western australia.
@@ -935,7 +906,6 @@ Janekovic, I., Y.&nbsp;Hetzel, C.&nbsp;Pattiaratchi, E.&nbsp;Wijeratne, and A.&n
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">113
 </td><td>
-  Hollingsworth]Janssen1989
 Janssen, P.&nbsp;A., P.&nbsp;Lionello, M.&nbsp;Reistad, and A.&nbsp;Hollingsworth (1989), Hindcasts
   and data assimilation studies with the wam model during the seasat period,
   Journal of Geophysical Research: Oceans, <b> 94</b>(C1), 973-993.
@@ -1018,7 +988,6 @@ Karypis, G. (2011), Metis and parmetis, pp. 1117-1124.
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">124
 </td><td>
-  Huang, Wang, Teng, Forrest et&nbsp;al.]art:kerr2013
 Kerr, P.&nbsp;C., A.&nbsp;S. Donahue, J.&nbsp;J. Westerink, R.&nbsp;A. Luettich, L.&nbsp;Zheng, R.&nbsp;H.
   Weisberg, Y.&nbsp;Huang, H.&nbsp;Wang, Y.&nbsp;Teng, D.&nbsp;Forrest, et&nbsp;al. (2013), Us ioos
   coastal and ocean modeling testbed: Inter-model evaluation of tides, waves,
@@ -1053,7 +1022,6 @@ Komen, G.&nbsp;J., S.&nbsp;Hasselmann, and K.&nbsp;Hasselmann (1984), On the exi
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">128
 </td><td>
-  and Janssen]bk:WAM94
 Komen, G.&nbsp;J., L.&nbsp;Cavaleri, M.&nbsp;Donelan, K.&nbsp;Hasselmann, S.&nbsp;Hasselmann, and P.&nbsp;A.
   E.&nbsp;M. Janssen (1994), Dynamics and modelling of ocean waves,
   Cambridge University Press, 532 pp.
@@ -1091,7 +1059,6 @@ Leckler, F. (2013), Observation and modelling of wave breaking, Ph.D. thesis,
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">133
 </td><td>
-  and Dulov]Leckler&al.2015
 Leckler, F., F.&nbsp;Ardhuin, C.&nbsp;Peureux, A.&nbsp;Benetazzo, F.&nbsp;Bergamasco, and V.&nbsp;Dulov
   (2015), Analysis and interpretation of frequency-wavenumber spectra of young
   wind waves, J. Phys. Oceanogr., <b> 45</b>, 2484-2496,
@@ -1218,7 +1185,6 @@ Liu, Q., A.&nbsp;V. Babanin, Y.&nbsp;Fan, S.&nbsp;Zieger, C.&nbsp;Guan, and I.-J
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">149
 </td><td>
-  Romero, Zieger, Qiao, and Guan]Liu2018
 Liu, Q., W.&nbsp;E. Rogers, A.&nbsp;V. Babanin, I.&nbsp;R. Young, L.&nbsp;Romero, S.&nbsp;Zieger,
   F.&nbsp;Qiao, and C.&nbsp;Guan (submittednatexlaba), Observation-based source
   terms in the third-generation wave model WAVEWATCH III: updates and
@@ -1228,7 +1194,6 @@ Liu, Q., W.&nbsp;E. Rogers, A.&nbsp;V. Babanin, I.&nbsp;R. Young, L.&nbsp;Romero
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">150
 </td><td>
-  Guan]Liu2018ic5
 Liu, Q., W.&nbsp;E. Rogers, A.&nbsp;Babanin, J.&nbsp;Li, and C.&nbsp;Guan
   (submittednatexlabb), Spectral modelling of ice-induced wave decay:
   comparisons and limitations, Ocean Modelling.
@@ -1276,7 +1241,6 @@ Madsen, P., and O.&nbsp;Sorensen (1993), Bound waves and triad interactions in
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">156
 </td><td>
-  and Rey]art:Mea07
 Magne, R., K.&nbsp;Belibassakis, T.&nbsp;H.&nbsp;C. Herbers, F.&nbsp;Ardhuin, W.&nbsp;C. O'Reilly, and
   V.&nbsp;Rey (2007), Evolution of surface gravity waves over a submarine canyon,
   J. Geophys. Res., <b> 112</b>(C1), doi10.1029/2005JC003035.
@@ -1315,7 +1279,6 @@ Mellor, M. (1986), Mechanical behavior of sea ice, in The Geophysics
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">161
 </td><td>
-  Mazzino]art:Mentaschi2015a
 Mentaschi, L., G.&nbsp;Besio, F.&nbsp;Cassola, and A.&nbsp;Mazzino (2015natexlaba),
   Performance evaluation of wavewatch iii in the mediterranean sea,
   Ocean Modelling, <b> 90</b>, 82-94.
@@ -1324,7 +1287,6 @@ Mentaschi, L., G.&nbsp;Besio, F.&nbsp;Cassola, and A.&nbsp;Mazzino (2015natexlab
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">162
 </td><td>
-  Mendez, and Menendez]art:Mentaschi2015b
 Mentaschi, L., J.&nbsp;P&eacute;rez, G.&nbsp;Besio, F.&nbsp;Mendez, and M.&nbsp;Menendez
   (2015natexlabb), Parameterization of unresolved obstacles in wave
   modelling: A source term approach, Ocean Mod., <b> 96</b>, 93-102,
@@ -1334,7 +1296,6 @@ Mentaschi, L., J.&nbsp;P&eacute;rez, G.&nbsp;Besio, F.&nbsp;Mendez, and M.&nbsp;
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">163
 </td><td>
-  Voukouvalas, Feyen, and Besio]art:Mentaschi2018a
 Mentaschi, L., G.&nbsp;Kakoulaki, M.&nbsp;Vousdoukas, E.&nbsp;Voukouvalas, L.&nbsp;Feyen, and
   G.&nbsp;Besio (2018natexlaba), Parameterizing unresolved obstacles with
   source terms in wave modeling: A real-world application, Ocean Mod.,
@@ -1344,7 +1305,6 @@ Mentaschi, L., G.&nbsp;Kakoulaki, M.&nbsp;Vousdoukas, E.&nbsp;Voukouvalas, L.&nb
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">164
 </td><td>
-  Voukouvalas, Pereira, and Feyen]art:Mentaschi2018b
 Mentaschi, L., G.&nbsp;Kakoulaki, M.&nbsp;Vousdoukas, E.&nbsp;Voukouvalas, P.&nbsp;Pereira, and
   L.&nbsp;Feyen (2018natexlabb), On spatial resolution and subscale effects in
   global wave models, Ocean Mod., p. submitted.
@@ -1353,7 +1313,6 @@ Mentaschi, L., G.&nbsp;Kakoulaki, M.&nbsp;Vousdoukas, E.&nbsp;Voukouvalas, P.&nb
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">165
 </td><td>
-  and Besio]art:Mentaschi2018c
 Mentaschi, L., M.&nbsp;Vousdoukas, , L.&nbsp;Feyen, and G.&nbsp;Besio (2018natexlabc),
   alphabetalab: automatic estimation of subscale transparencies for the
   unresolved obstacles source term in ocean wave modelling, SoftwareX,
@@ -1370,8 +1329,6 @@ Metcalf, M., and J.&nbsp;Reid (1999), FORTRAN 90/95 explained, second
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">167
 </td><td>
-  Wallcraft, Zamudio, Franklin, Posey, Phelps, Hogan, Bub, and
-  Dehaan]art:Metz14
 Metzger, E.&nbsp;J., O.&nbsp;M. Smedstad, P.&nbsp;G. Thoppil, H.&nbsp;E. Hurlburt, J.&nbsp;A. Cummings,
   A.&nbsp;J. Wallcraft, L.&nbsp;Zamudio, D.&nbsp;S. Franklin, P.&nbsp;G. Posey, M.&nbsp;W. Phelps, P.&nbsp;J.
   Hogan, F.&nbsp;L. Bub, and C.&nbsp;J. Dehaan (2014), US Navy operational global
@@ -1486,7 +1443,6 @@ Perrie, W., and D.&nbsp;T. Resio (2009), A two-scale approximation for efficient
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">181
 </td><td>
-  Auclair]art:Perrie2013
 Perrie, W., B.&nbsp;Toulany, D.&nbsp;T. Resio, A.&nbsp;Roland, and J.-P. Auclair
   (2013natexlaba), A two-scale approximation for wave–-wave interactions
   in an operational wave model, Ocean Mod., <b> 70</b>, 38 - 51,
@@ -1496,7 +1452,6 @@ Perrie, W., B.&nbsp;Toulany, D.&nbsp;T. Resio, A.&nbsp;Roland, and J.-P. Auclair
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">182
 </td><td>
-  Auclair]art:perrie2013two
 Perrie, W., B.&nbsp;Toulany, D.&nbsp;T. Resio, A.&nbsp;Roland, and J.-P. Auclair
   (2013natexlabb), A two-scale approximation for wave-wave interactions
   in an operational wave model, Ocean Modelling, <b> 70</b>, 38-51.
@@ -1505,7 +1460,6 @@ Perrie, W., B.&nbsp;Toulany, D.&nbsp;T. Resio, A.&nbsp;Roland, and J.-P. Auclair
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">183
 </td><td>
-  Beardsley, Qi, Hu, Casey, and Shen]art:perrie2018
 Perrie, W., B.&nbsp;Toulany, A.&nbsp;Roland, M.&nbsp;Dutour-Sikiric, C.&nbsp;Chen, R.&nbsp;C. Beardsley,
   J.&nbsp;Qi, Y.&nbsp;Hu, M.&nbsp;P. Casey, and H.&nbsp;Shen (2018), Modeling north atlantic
   nor'easters with modern wave forecast models, Journal of Geophysical
@@ -1515,7 +1469,6 @@ Perrie, W., B.&nbsp;Toulany, A.&nbsp;Roland, M.&nbsp;Dutour-Sikiric, C.&nbsp;Che
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">184
 </td><td>
-  Guimaraes]Peureux&al.2019
 Peureux, C., F.&nbsp;Ardhuin, and P.&nbsp;V. Guimaraes (2019), On the modulation and
   steepening of short gravity waves by longer waves, J. Phys.
   Oceanogr., <b> submitted</b>.
@@ -1619,7 +1572,6 @@ Resio, D.&nbsp;T., C.&nbsp;E. Long, and W.&nbsp;Perrie (2011), The role of nonli
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">197
 </td><td>
-  Deconinck]art:ricchiuto2005
 Ricchiuto, M., &Aacute;.&nbsp;Cs'ik, and H.&nbsp;Deconinck (2005), Residual distribution
   for general time-dependent conservation laws, Journal of
   Computational Physics, <b> 209</b>(1), 249-289.
@@ -1688,7 +1640,6 @@ Rogers, W.&nbsp;E., A.&nbsp;V. Babanin, and D.&nbsp;W. Wang (2012), Observation-
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">205
 </td><td>
-  Cheng]art:RTS16
 Rogers, W.&nbsp;E., J.&nbsp;Thomson, H.&nbsp;H. Shen, M.&nbsp;J. Doble, P.&nbsp;Wadhams, and S.&nbsp;Cheng
   (2016), Dissipation of wind waves by pancake and frazil ice in the autumn
   Beaufort Sea, J. Geophys. Res., <b> 121</b>, 7991-8007,
@@ -1698,7 +1649,6 @@ Rogers, W.&nbsp;E., J.&nbsp;Thomson, H.&nbsp;H. Shen, M.&nbsp;J. Doble, P.&nbsp;
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">206
 </td><td>
-  Allard]rep:RPLA18
 Rogers, W.&nbsp;E., P.&nbsp;Posey, L.&nbsp;Li, and R.&nbsp;A. Allard (2018natexlaba),
   Forecasting and hindcasting waves in and near the marginal ice zone: Wave
   modeling and the ONR &quot;Sea State&quot; field experiment, NRL Memorandum
@@ -1709,7 +1659,6 @@ Rogers, W.&nbsp;E., P.&nbsp;Posey, L.&nbsp;Li, and R.&nbsp;A. Allard (2018natexl
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">207
 </td><td>
-  Kohout]rep:RMK18
 Rogers, W.&nbsp;E., M.&nbsp;H. Meylan, and A.&nbsp;L. Kohout (2018natexlabb), Frequency
   distribution of dissipation of energy of ocean waves by sea ice using data
   from Wave Array 3 of the ONR &quot;Sea State&quot; field experiment, NRL
@@ -1744,7 +1693,6 @@ Roland, A., and F.&nbsp;Ardhuin (2014), On the developments of spectral wave mod
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">211
 </td><td>
-  Liau]pro:rol2006a
 Roland, A., U.&nbsp;Zanke, T.-W. Hsu, S.-H. Ou, and J.-M. Liau (2006natexlaba),
   Spectral wave modelling on unstructured grids with the wwm (wind wave model)
   i: The deep water case, in Third Chinese-German Joint Symposium on
@@ -1754,7 +1702,6 @@ Roland, A., U.&nbsp;Zanke, T.-W. Hsu, S.-H. Ou, and J.-M. Liau (2006natexlaba),
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">212
 </td><td>
-  Wang]pro:rol2006b
 Roland, A., U.&nbsp;Zanke, T.-W. Hsu, S.-H. Ou, J.-M. Liau, and S.-K. Wang
   (2006natexlabb), Verification of a 3rd generation fem spectral wave
   model for shallow and deep water applications, in 25th International
@@ -1765,7 +1712,6 @@ Roland, A., U.&nbsp;Zanke, T.-W. Hsu, S.-H. Ou, J.-M. Liau, and S.-K. Wang
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">213
 </td><td>
-  and Zanke]art:rol2009
 Roland, A., A.&nbsp;Cucco, C.&nbsp;Ferrarin, T.-W. Hsu, J.-M. Liau, S.-H. Ou,
   G.&nbsp;Umgiesser, and U.&nbsp;Zanke (2009), On the development and verification of a
   2-d coupled wave-current model on unstructured meshes, Journal of
@@ -1775,7 +1721,6 @@ Roland, A., A.&nbsp;Cucco, C.&nbsp;Ferrarin, T.-W. Hsu, J.-M. Liau, S.-H. Ou,
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">214
 </td><td>
-  Brovchenko, Dutour-Sikiric, and Zanke]art:rol2012
 Roland, A., Y.&nbsp;J. Zhang, H.&nbsp;V. Wang, Y.&nbsp;Meng, Y.-C. Teng, V.&nbsp;Maderich,
   I.&nbsp;Brovchenko, M.&nbsp;Dutour-Sikiric, and U.&nbsp;Zanke (2012), A fully coupled 3d
   wave-current interaction model on unstructured grids, Journal of
@@ -1785,11 +1730,6 @@ Roland, A., Y.&nbsp;J. Zhang, H.&nbsp;V. Wang, Y.&nbsp;Meng, Y.-C. Teng, V.&nbsp
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">215
 </td><td>
-  Kistler, Woollen, Behringer, Liu, Stokes, Grumbine, Gayno, Wang, Hou, Chuang,
-  Juang, Sela, Iredell, Treadon, Kleist, Delst, Keyser, Derber, Ek, Meng, Wei,
-  Yang, Lord, van&nbsp;den Dool, Kumar, Wang, Long, Chelliah, Xue, Huang, Schemm,
-  Ebisuzaki, Lin, Xie, Chen, Zhou, Higgins, Zou, Liu, Chen, Han, Cucurull,
-  Reynolds, Rutledge, and Goldberg]art:CFSRR10
 Saha, S., S.&nbsp;Moorthi, H.&nbsp;Pan, X.&nbsp;Wu, J.&nbsp;Wang, S.&nbsp;Nadiga, P.&nbsp;Tripp, R.&nbsp;Kistler,
   J.&nbsp;Woollen, D.&nbsp;Behringer, H.&nbsp;Liu, D.&nbsp;Stokes, R.&nbsp;Grumbine, G.&nbsp;Gayno, J.&nbsp;Wang,
   Y.&nbsp;Hou, H.&nbsp;Chuang, H.&nbsp;Juang, J.&nbsp;Sela, M.&nbsp;Iredell, R.&nbsp;Treadon, D.&nbsp;Kleist,
@@ -1804,7 +1744,6 @@ Saha, S., S.&nbsp;Moorthi, H.&nbsp;Pan, X.&nbsp;Wu, J.&nbsp;Wang, S.&nbsp;Nadiga
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">216
 </td><td>
-  Heterich]pro:Sea78
 Shemdin, O., K.&nbsp;Hasselmann, S.&nbsp;V. Hsiao, and K.&nbsp;Heterich (1978), Nonlinear and
   linear bottom interaction effects in shallow water, in Turbulent
   fluxes through the sea surface, wave dynamics and prediction, pp. 347-365,
@@ -1814,7 +1753,6 @@ Shemdin, O., K.&nbsp;Hasselmann, S.&nbsp;V. Hsiao, and K.&nbsp;Heterich (1978), 
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">217
 </td><td>
-  et&nbsp;al.]art:sikiric2012
 Sikiri'c, M.&nbsp;D., A.&nbsp;Roland, I.&nbsp;Tomaz, I.&nbsp;Janekovi'c, et&nbsp;al. (2012),
   Hindcasting the adriatic sea near-surface motions with a coupled wave-current
   model, Journal of Geophysical Research: Oceans, <b> 117</b>(C12).
@@ -1823,7 +1761,6 @@ Sikiri'c, M.&nbsp;D., A.&nbsp;Roland, I.&nbsp;Tomaz, I.&nbsp;Janekovi'c, et&nbsp
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">218
 </td><td>
-  Tomaz̆i'c, and Kuzmi'c]art:sikiric2013
 Sikiri'c, M.&nbsp;D., A.&nbsp;Roland, I.&nbsp;Janekovi'c, I.&nbsp;Tomaz̆i'c, and
   M.&nbsp;Kuzmi'c (2013), Coupling of the regional ocean modeling system (roms)
   and wind wave model, Ocean Modelling, <b> 72</b>, 59-73.
@@ -1832,7 +1769,6 @@ Sikiri'c, M.&nbsp;D., A.&nbsp;Roland, I.&nbsp;Janekovi'c, I.&nbsp;Tomaz̆i'c, an
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">219
 </td><td>
-  Ivatek-Sahdan, and Tudor]art:sikiric2018
 Sikiri'c, M.&nbsp;D., D.&nbsp;Ivankovi'c, A.&nbsp;Roland, S.&nbsp;Ivatek-Sahdan, and
   M.&nbsp;Tudor (2018), Operational wave modelling in the adriatic sea with the wind
   wave model, Pure and Applied Geophysics, pp. 1-15.
@@ -1841,7 +1777,6 @@ Sikiri'c, M.&nbsp;D., D.&nbsp;Ivankovi'c, A.&nbsp;Roland, S.&nbsp;Ivatek-Sahdan,
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">220
 </td><td>
-  Alves, and Westhuysen]Smith2018
 Smith, J.&nbsp;M., T.&nbsp;Hesser, M.&nbsp;A. Bryant, A.&nbsp;Roland, A.&nbsp;Chawla, A.&nbsp;Abdolali,
   H.&nbsp;Alves, and A.&nbsp;V.&nbsp;D. Westhuysen (2018), Validation of unstructured
   wavewatch iii for nearshore waves, Proceeding of 36th International
@@ -1890,7 +1825,6 @@ Teixeira, M. A.&nbsp;C., and S.&nbsp;E. Belcher (2002), On the distortion of tur
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">226
 </td><td>
-  Group (WW3DG)(2016)]ww3man2016
 The WAVEWATCH III<var>:</var>textsuperscripttextregistered Development Group
   (WW3DG) (2016), User manual and system documentation of WAVEWATCH
   III&nbsp;textsuperscripttextregistered version 5.16, Tech. Note 329,
@@ -2207,7 +2141,6 @@ Tolman, H.&nbsp;L., and V.&nbsp;M. Krasnopolsky (2004), Nonlinear interactions i
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">266
 </td><td>
-  Chao, Chen, and Gerald]tol:WaF02
 Tolman, H.&nbsp;L., B.&nbsp;Balasubramaniyan, L.&nbsp;D. Burroughs, D.&nbsp;V. Chalikov, Y.&nbsp;Y.
   Chao, H.&nbsp;S. Chen, and V.&nbsp;M. Gerald (2002), Development and implementation of
   wind generated ocean surface wave models at NCEP, Wea.
@@ -2225,7 +2158,6 @@ Tracy, B., and D.&nbsp;T. Resio (1982), Theory and calculation of the nonlinear
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">268
 </td><td>
-  Hanson]tol:Oahu07a
 Tracy, B., E.-M. Devaliere, T.&nbsp;Nicolini, H.&nbsp;L. Tolman, and J.&nbsp;L. Hanson (2007),
   Wind sea and swell delineation for numerical wave modeling, in
   10<var><sup>th</sup></var> international workshop on wave hindcasting and forecasting
@@ -2243,7 +2175,6 @@ Tracy, F.&nbsp;T., B.&nbsp;Tracy, and D.&nbsp;T. Resio (2006), ERDC MSRC Resourc
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">270
 </td><td>
-  Young]art:Tea10
 Tsagareli, K.&nbsp;N., A.&nbsp;V. Babanin, D.&nbsp;J. Walker, and I.&nbsp;R. Young (2010),
   Numerical investigation of spectral evolution of wind waves. Part I:
   Wind-input source function, J. Phys. Oceanogr., <b> 40</b>,
@@ -2253,7 +2184,6 @@ Tsagareli, K.&nbsp;N., A.&nbsp;V. Babanin, D.&nbsp;J. Walker, and I.&nbsp;R. You
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">271
 </td><td>
-  Bj&ouml;rkqvist, and Kahma]art:Tuomi2014
 Tuomi, L., H.&nbsp;Pettersson, C.&nbsp;Fortelius, K.&nbsp;Tikka, J.-V. Bj&ouml;rkqvist, and
   K.&nbsp;K. Kahma (2014), Wave modelling in archipelagos, Coastal
   Engineering, <b> 83</b>, 205-220.
@@ -2269,7 +2199,6 @@ Valcke, S. (2013), The OASIS3 coupler: a European climate modelling
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">273
 </td><td>
-  Devaliere]art:WHD13
 Van der Westhuysen, A.&nbsp;J., J.&nbsp;L. Hanson, and E.&nbsp;M. Devaliere (2016), Spatial
   and temporal tracking of wave systems, J. Atmos. Oceanic Techn., `In
   prep.
@@ -2304,8 +2233,6 @@ Van Vledder, G.&nbsp;P. (2002natexlabb), A subroutine version of the
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">277
 </td><td>
-  Sutherland, Accensi, Hamon, P&eacute;rignon, Thomson, Benetazzo, and
-  Ferrant]Guimaraes2018
 Veras&nbsp;Guimar&atilde;es, P., F.&nbsp;Ardhuin, P.&nbsp;Sutherland, M.&nbsp;Accensi, M.&nbsp;Hamon,
   Y.&nbsp;P&eacute;rignon, J.&nbsp;Thomson, A.&nbsp;Benetazzo, and P.&nbsp;Ferrant (2018), A surface
   kinematics buoy (skib) for wave-current interaction studies, Ocean
@@ -2345,7 +2272,6 @@ Wadhams, P. (1975), Airborne laser profiling of swell in an open ice field,
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">282
 </td><td>
-  Moore]art:WAD88
 Wadhams, P., V.&nbsp;Squire, D.&nbsp;Goodman, A.&nbsp;Cowan, and S.&nbsp;Moore (1988), The
   attenuation rates of ocean waves in the marginal ice zone, J.
   Geophys. Res., <b> 93</b>, 6,799-6,818.
@@ -2399,7 +2325,6 @@ Whitham, G.&nbsp;B. (1965), A general approach to linear and non-linear dispersi
 </td></tr><tr><td width="20%" valign="top">
 <a name="-">289
 </td><td>
-  Bertino]art:Wea13
 Williams, T.&nbsp;D., L.&nbsp;G. Bennetts, V.&nbsp;A. Squire, D.&nbsp;Dumont, and L.&nbsp;Bertino
   (2013), Wave-ice interactions in the marginal ice zone. Part 1:
   Theoretical foundations, Ocean Mod., <b> 70</b>(1), 81-91,
