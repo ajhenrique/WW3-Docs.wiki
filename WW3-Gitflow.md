@@ -14,7 +14,6 @@ feature: These are the branches where developers work. They are always created o
 release: This branch is created once the development reaches a certain stage that you are ready to “freeze” the code for release to the community. A release branch is where detailed/exhaustive testing happens and bugs are fixed. This branch keeps getting merged back to develop to ensure that bug fixes get back to the main development trunk. 
 hotfix: This is a bugfix branch that is only created from the master to address immediate fixes that were overlooked in the testing process (it will happen, rest assured). 
 
-[[/images/git-model-2x.png]]
 
 Figure 1: A Git Flow branching Strategy taken from Vincent Driessen’s blog
 
