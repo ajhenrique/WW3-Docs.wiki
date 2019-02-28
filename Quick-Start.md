@@ -2,7 +2,7 @@
 
 There are three essential things you need to know to get started as a WW3 developer:
 * [[What is WW3|About WW3]].
-* [What is GitHub?](https://guides.github.com/introduction/flow/)
+* [What is GitHub](https://guides.github.com/introduction/flow/).
 * And [[what is GitFlow|WW3 Gitflow]], the framework we are adopting for WW3 Code Management.
 
 Given you know what WW3, GitHub and GitFlow are, this crash-course-style guide assumes the very best way to get started is to get your hands dirty and learn on the job. 
