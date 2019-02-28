@@ -1,14 +1,13 @@
 ## Quick Start
 
-### [What is GitHub?](https://guides.github.com/introduction/flow/)
+There are three essential things you need to know to get started as a WW3 developer:
+* This is the most obvious one: [[what is WW3|About WW3]].
+* That our development portal is [GitHub?](https://guides.github.com/introduction/flow/)
+* And that we are adopting GitFlow as the framework for WW3 Code Management. But... [[What is GitFlow?|WW3 Gitflow]].
 
-### [[What is WW3|About WW3]]
+Given you know what WW3, GitHub and GitFlow are, this crash-course-style guide assumes the very best way to get started is to get your hands dirty and learn on the job. 
 
-### [[What is GitFlow?|WW3 Gitflow]]
-
-Given you know what WW3 and GitHub are (hint: check the two links above), this guide assumes the best way to get started is to get your hands dirty and learn on the job. 
-
-Before you do that, note that the WW3 package has two parts that need to be combined so all runs smoothly: the GitHub repo itself, and a binary data file bundle that needs to be obtained from our ftp site. To do that follow the steps below.
+Before you do that, note that the WW3 package has **two parts** that need to be combined so all runs smoothly: the GitHub repo itself, and a binary data file bundle that needs to be obtained from our ftp site. To do that follow the steps below.
 
 ### Step 1 _Clone the WW3 Repo_
 
@@ -23,7 +22,7 @@ Before you do that, note that the WW3 package has two parts that need to be comb
 ### Step 3 _Set up your model environment_
 `./model/bin/w3_setup model -c <comp> -s <switch>`
 
-### Good Ideas 
+### Good Getting-Started Ideas 
 
 * Once you become familiar with the code and are ready to become a developer, read the [[Developer Guide]]
 * If you decide to start adding stuff to the WW3 repo before reading the [[Developer Guide]] (NOT recommended), we are assuming that you are committing to the following rules shared by our development community
