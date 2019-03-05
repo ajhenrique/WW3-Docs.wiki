@@ -12,7 +12,7 @@ For more detailed information:
 
 [[Output Options]]
 
-[[WW3 Manual References]]
+[[WW3 Manual References | References]]
 
 [MetEd WAVEWATCH III Course](https://www.meted.ucar.edu/oceans/wavewatch3/)
 
